@@ -55,7 +55,7 @@ If they pick a date, show who was present or absent that day
 Keep repeating until the user chooses to exit
 
 ### Flowchart  
-Attach or draw a flowchart showing how the program will work.  
+https://drive.google.com/file/d/1Fu9CFJMGlUZQ9wMF5_gwwCgk3pSsysXC/view?usp=drivesdk
 
 ---
 
