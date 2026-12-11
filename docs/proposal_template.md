@@ -60,6 +60,6 @@ https://drive.google.com/file/d/1Fu9CFJMGlUZQ9wMF5_gwwCgk3pSsysXC/view?usp=drive
 ---
 
 ## 📂 GitHub Repository Link  
-
+https://github.com/minjeo-01/CS2Camia_Group7_MovieRatingsDatabase
 
 ---
