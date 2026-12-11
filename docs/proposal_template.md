@@ -1,63 +1,58 @@
-# 📌 Project Proposal (Draft)
+# 📌 Project Proposal
 
 ## 📝 Project Title  
-*Enter your initial project title here.*  
+Student Attendance Monitoring System
 
 ---
 
 ## 🔍 Problem Statement  
-What real-world problem does your project want to solve?  
-- Describe the issue or need you identified.  
-- Explain why this problem is relevant and worth solving.  
-- Relate the problem to the dataset you selected (e.g., hospital, ecommerce, students, etc.).  
+Keeping track of student attendance sounds simple, yet missed classes, late arrivals, and class cutting add up fast before anyone notices. When records sit in long daily lists, teachers have a hard time spotting who needs help early. This project focuses on student attendance so schools can see patterns clearly instead of reacting only when grades drop.
 
 ---
 
 ## 🎯 Project Objectives  
-Write at least **2–3 clear objectives** your project aims to achieve. Example:  
-- Objective 1: To analyze and summarize data from the chosen JSON dataset.  
-- Objective 2: To help users gain meaningful insights (e.g., averages, trends, patterns).  
-- Objective 3: To practice JSON handling and Python programming concepts.  
+- Objective 1: To organize daily student attendance records into clear summaries.
+- Objective 2: To spot patterns such as frequent tardiness, cutting class, and unexcused absences.
+- Objective 3: To make checking individual and class-wide attendance faster for teachers.
 
 ---
 
 ## ⚙️ Planned Features  
-Your program must have **at least 5 features (minimum)**.  
-We have provided **2 starter ideas** for each dataset — you must design **at least 3 additional features**.  
-
-- Feature 1: *(Starter idea)*  
-- Feature 2: *(Starter idea)*  
-- Feature 3: *(Your own idea)*  
-- Feature 4: *(Your own idea)*  
-- Feature 5: *(Your own idea)*  
-
-*(You may add more features if you like.)*  
-
+- Feature 1 (Starter Idea): Look up one student's attendance history.
+- Feature 2 (Starter Idea): Show a summary of attendance for the whole class.
+- Feature 3 (Your Own Idea): Check each student's attendance rate.
+- Feature 4 (Your Own Idea): List students with repeated absences, tardiness, or cut classes.
+- Feature 5 (Your Own Idea): View how the class did on a specific school day.
+- 
 ---
 
 ## ⌨️ Planned Inputs and Outputs  
 
 - **Inputs**  
-  - What kind of data will the user provide (if any)?  
-  - Example: student ID, date range, product name  
+  - Menu option chosen by the user
+  - A student's ID
+  - A school date
+  - An attendance status (like late or absent)
 
 - **Outputs**  
-  - What kind of results will your program display?  
-  - Example: class averages, top products, weather summary  
+  - A student's attendance record
+  - Class-wide attendance totals
+  - Each student's attendance rate
+  - A list of students for a chosen date or attendance issue
 
 ---
 
 ## 🧠 Logic Plan  
-Describe your program’s logic:  
-
 ### Pseudocode  
-Write your steps in plain English. Example:  
-Load JSON file
-Display menu of features
-If user chooses "1", compute average grade per student
-If user chooses "2", list all borrowed books
-Repeat until user exits program
-
+Open the attendance records
+Show the menu of options
+Ask the user what they want to check
+If they pick a student, show that student's attendance
+If they pick class summary, show totals for everyone
+If they pick attendance rate, show how often each student attends
+If they pick an issue, list the students who have it
+If they pick a date, show who was present or absent that day
+Keep repeating until the user chooses to exit
 
 ### Flowchart  
 Attach or draw a flowchart showing how the program will work.  
@@ -65,7 +60,6 @@ Attach or draw a flowchart showing how the program will work.
 ---
 
 ## 📂 GitHub Repository Link  
-Paste your GitHub repository link here:  
-`https://github.com/username/project-proposal`  
+
 
 ---
